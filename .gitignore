@@ -1,0 +1,15 @@
+# IMVU-owned files: download them from IMVU, do not commit them
+skeleton/*.xsf
+Female04*.glb
+Female04*.xaf
+Male03*.glb
+*.blend
+# build / cache
+__pycache__/
+build/
+dist/
+*.pyc
+*.task
+
+# Include the project's custom body preview
+!Female04 (poses).glb
